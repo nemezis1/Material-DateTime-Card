@@ -60,7 +60,6 @@ A clean, Material-inspired Lovelace card for Home Assistant to view and edit `in
 | `auto_advance` | `boolean` | `true` | Automatically advances to the next step/view after selecting a value. |
 | `hour_to_minute` | `boolean` | `true` | Automatically switches the clock dial from hours to minutes after picking an hour. |
 
-*(Adjust or remove any option rows above if your card schema uses different property names.)*
 
 ### Examples
 
