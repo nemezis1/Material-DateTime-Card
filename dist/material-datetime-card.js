@@ -1387,7 +1387,7 @@ if (!window.customCards.some((c) => c.type === "material-datetime-card")) {
     name: "Material DateTime Card",
     description: "Material DateTime Card custom copy.",
     preview: true,
-    documentationURL: "https://github.com/Raptor05/material-datetime-card",
+    documentationURL: "https://github.com/nemezis1/Material-DateTime-Card",
   });
 }
 console.info(`%c Material-DateTime-Card %c v${CDT_VERSION} `, "background:#03a9f4;color:#fff;font-weight:700", "background:#444;color:#fff");
