@@ -23,14 +23,23 @@ A clean, Material-inspired Lovelace card for Home Assistant to view and edit `in
 ### HACS (Recommended)
 
 1. Open **HACS** in Home Assistant.
+2. Search for **Material Datetime Card**.
+3. Click **Download** and confirm the installation.
+4. Refresh your browser cache (`Ctrl+F5` / `Cmd+Shift+R`).
+
+#### Manual Custom Repository (Fallback)
+
+If the card is not yet visible in the default HACS catalog:
+
+1. Open **HACS** in Home Assistant.
 2. Click the three dots in the top right corner and select **Custom repositories**.
-3. Add `https://github.com/nemezis1/material-datetime-card` with category **Dashboard**.
+3. Add `https://github.com/nemezis1/Material-DateTime-Card` with category **Dashboard**.
 4. Find **Material Datetime Card** in HACS and click **Download**.
 5. Refresh your browser cache (`Ctrl+F5` / `Cmd+Shift+R`).
 
 ### Manual Installation
 
-1. Download `material-datetime-card.js` from the [latest release](https://github.com/YOUR_USERNAME/material-datetime-card/releases).
+1. Download `material-datetime-card.js` from the [latest release](https://github.com/nemezis1/Material-DateTime-Card/releases).
 2. Copy it to your Home Assistant `config/www/` directory.
 3. Go to **Settings → Dashboards → Resources** (or add to `configuration.yaml` under `lovelace.resources`) and add:
    - **URL:** `/local/material-datetime-card.js`
